@@ -1,5 +1,6 @@
 #! /usr/bin/python3-64
 # ff-creator-post-processor.py
+# Supports: FlashForge Creator Pro 2 and Creator Pro 3 (IDEX)
 
 # LICENSE & COPYRIGHT
 # Copyright 2022 Jacotheron
